@@ -31,8 +31,6 @@ export default defineConfig({
       workbox: {
         // Cache the app, the runtime and the two phone-sized models up front.
         globPatterns: ['**/*.{js,mjs,css,html,svg,png,woff2,wasm,onnx,webmanifest}'],
-        // The 640 model is the largest, so it is cached the first time someone picks it.
-        globIgnores: ['**/models/best_640.onnx'],
         maximumFileSizeToCacheInBytes: 20 * 1024 * 1024,
         navigateFallback: 'index.html',
         cleanupOutdatedCaches: true,
